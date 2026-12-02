@@ -1,0 +1,37 @@
+/* Sprout Valley — the page around the canvas. The game draws everything
+   itself; this only centres the garden and hides the native cursor so the
+   watering can in hand is the one the player sees. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #7ec850;
+  height: 100%;
+}
+
+#stage {
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#game {
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(31, 58, 23, 0.45);
+  cursor: none;
+  background: #bfe8ff;
+}
+
+#fallback {
+  display: none;
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  color: #3d2b1f;
+  max-width: 560px;
+  text-align: center;
+}
